@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installa trattoV — su Windows e su Mac</title>
+<meta name="description" content="Installa trattoV sul computer: grafica vettoriale e ritocco foto in un'unica app, gratis, anche senza internet e sempre aggiornata.">
+<meta name="theme-color" content="#07080d">
+<!--HEAD-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#07080d;--ink:#eef0f8;--muted:#9198ae;--faint:#80889e;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.15);--field:rgba(255,255,255,.055);--sel:#8b7bff}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.bg{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.bg i{position:absolute;border-radius:50%;filter:blur(100px);opacity:.5}
+.bg i:nth-child(1){width:640px;height:640px;left:-180px;top:-220px;background:#5b3cff}
+.bg i:nth-child(2){width:560px;height:560px;right:-200px;top:18%;background:#ff3fc8;opacity:.32}
+.bg i:nth-child(3){width:520px;height:520px;left:28%;bottom:-300px;background:#18c7ff;opacity:.22}
+main{position:relative;z-index:1;max-width:1040px;margin:0 auto;padding:56px 24px 40px}
+.hero{text-align:center;margin-bottom:34px}
+.logo{width:88px;height:88px;margin:0 auto 14px;filter:drop-shadow(0 14px 34px rgba(124,92,255,.45))}.logo svg{width:88px;height:88px}
+h1{margin:0;font:700 46px/1.05 'Space Grotesk',Inter,sans-serif;letter-spacing:-1px}
+h1 span{background:linear-gradient(100deg,#a596ff,#ff8ae8 60%,#7fe9ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:640px;margin:14px auto 0;color:var(--muted);font-size:16.5px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.btn{appearance:none;display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 24px;border-radius:14px;border:1px solid var(--line2);background:var(--field);color:var(--ink);font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:rgba(255,255,255,.1)}
+.btn.pri{border:0;background:linear-gradient(120deg,#6d5cff,#c04dff 55%,#ff4fd8);box-shadow:0 12px 34px rgba(180,77,255,.4)}
+.btn.pri:hover{filter:brightness(1.08)}
+.note{margin:14px auto 0;max-width:620px;color:var(--muted);font-size:14px;min-height:22px}
+.note b{color:var(--ink)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{padding:24px 24px 20px;border-radius:22px;background:linear-gradient(180deg,rgba(28,30,48,.72),rgba(14,15,26,.78));border:1px solid var(--line2);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.card.mine{border-color:rgba(139,123,255,.6);box-shadow:0 0 0 1px rgba(139,123,255,.35),0 18px 50px rgba(124,92,255,.18)}
+.card h2{display:flex;align-items:center;gap:10px;margin:0 0 10px;font:700 21px 'Space Grotesk',Inter,sans-serif}
+.card h2 small{margin-left:auto;font:600 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#c9bfff;background:rgba(124,92,255,.22);padding:4px 9px;border-radius:999px}
+.card h2 svg{width:22px;height:22px;flex:none}
+ol{margin:0;padding-left:22px}ol li{margin:8px 0;padding-left:4px}ol li::marker{color:var(--sel);font-weight:700}
+.alt{margin:14px 0 0;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--line);color:var(--muted);font-size:14px}
+.wide{margin-top:18px}
+.tips{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 26px}
+.tips li{color:var(--muted);font-size:14.5px}.tips b{color:var(--ink);display:block;margin-bottom:2px}
+kbd{display:inline-block;min-width:22px;text-align:center;font:600 12px Inter,sans-serif;padding:2px 7px;border-radius:7px;background:rgba(255,255,255,.1);border:1px solid var(--line2);color:var(--ink);margin:0 1px}
+footer{margin-top:30px;text-align:center;color:var(--faint);font-size:13px}footer a{color:#c9bfff}
+@media (max-width:760px){.cards,.tips{grid-template-columns:1fr}h1{font-size:36px}main{padding-top:36px}}
+</style>
+</head>
+<body>
+<div class="bg"><i></i><i></i><i></i></div>
+<main>
+  <header class="hero">
+    <div class="logo">/*LOGO*/</div>
+    <h1>Installa <span>trattoV</span></h1>
+    <p class="lead">Grafica vettoriale e ritocco delle foto in un’unica app. Gratis e senza account: si apre in una finestra sua, funziona anche senza internet e si aggiorna da sola.</p>
+    <div class="cta" id="cta"><a class="btn pri" href="./">Apri trattoV</a></div>
+    <p class="note" id="note"></p>
+  </header>
+  <section class="cards" id="cards">
+    <article class="card" id="cWin">
+      <h2><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10 4.5v7H3zM11 4.3l10-1.4v8.6H11zM3 12.5h7v7L3 18.5zM11 12.5h10v8.6l-10-1.4z"/></svg>Su Windows</h2>
+      <ol>
+        <li>Apri questa pagina con <b>Microsoft Edge</b>, che c’è già su ogni PC Windows, oppure con <b>Google Chrome</b>.</li>
+        <li>Clicca <b>Installa trattoV</b> qui sopra, oppure l’icona di installazione a destra nella barra degli indirizzi (in Edge si chiama «App disponibile»).</li>
+        <li>Conferma con <b>Installa</b>. trattoV si apre nella sua finestra e lo trovi nel menu Start.</li>
+        <li>Per averlo sempre a portata di mano: clic destro sulla sua icona nella barra delle applicazioni › <b>Aggiungi alla barra delle applicazioni</b>.</li>
+      </ol>
+      <p class="alt">Non vedi né il pulsante né l’icona? In Edge: menu <b>…</b> › <b>App</b> › <b>Installa trattoV</b>. In Chrome: menu <b>⋮</b> › <b>Trasmetti, salva e condividi</b> › <b>Installa…</b></p>
+    </article>
+    <article class="card" id="cMac">
+      <h2><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.8zM14.1 5.8c.6-.8 1.1-1.8 1-2.8-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.7-1 2.7 1 .1 2-.5 2.7-1.3z"/></svg>Su Mac</h2>
+      <ol>
+        <li>Apri questa pagina con <b>Google Chrome</b>. Se non ce l’hai, si scarica gratis da google.com/chrome.</li>
+        <li>Clicca <b>Installa trattoV</b> qui sopra, oppure l’icona di installazione a destra nella barra degli indirizzi.</li>
+        <li>Conferma con <b>Installa</b>. trattoV si apre nella sua finestra; lo ritrovi nel Launchpad e con Spotlight (<kbd>⌘</kbd><kbd>Spazio</kbd>, poi scrivi «trattoV»).</li>
+        <li>Per tenerlo nel Dock: clic destro sulla sua icona › Opzioni › <b>Mantieni nel Dock</b>.</li>
+      </ol>
+      <p class="alt">Non vedi né il pulsante né l’icona? Menu <b>⋮</b> › <b>Trasmetti, salva e condividi</b> › <b>Installa…</b></p>
+      <p class="alt"><b>Con Safari</b> (macOS Sonoma o successivo): apri trattoV e scegli File › <b>Aggiungi al Dock</b>. Funziona, ma quando salvi i file vanno nei Download invece di farti scegliere la cartella, e non c’è «Apri con».</p>
+    </article>
+  </section>
+  <section class="card wide">
+    <h2>Per usarlo al meglio</h2>
+    <ul class="tips">
+      <li><b>Salva dove vuoi.</b> Con <kbd class="mod">⌘</kbd><kbd>S</kbd> la prima volta scegli cartella e nome; dopo, lo stesso tasto riscrive lo stesso file.</li>
+      <li><b>Trova qualsiasi comando.</b> Premi <kbd class="mod">⌘</kbd><kbd>K</kbd> e scrivi cosa vuoi fare: «esporta», «arrotonda», «livello».</li>
+      <li><b>Apri i file dal computer.</b> Clic destro su un file .psd, .svg, .ai o .trattov.json › Apri con › trattoV. La prima volta il browser chiede il permesso.</li>
+      <li><b>I font del computer.</b> Nel selettore dei font apri la scheda «Computer»: la prima volta il browser chiede il permesso di elencarli.</li>
+      <li><b>Anche senza internet.</b> Una volta installato, trattoV si apre e funziona anche offline.</li>
+      <li><b>Aggiornamenti da soli.</b> Quando esce una nuova versione compare «È pronta una nuova versione»: clicca Aggiorna, il lavoro aperto resta.</li>
+      <li><b>File recenti e lavoro da riprendere.</b> Sono nella schermata iniziale: il lavoro non salvato si recupera con «Riprendi».</li>
+      <li><b>I tuoi lavori restano tuoi.</b> Profilo, impegni e disegni stanno sul tuo computer: l’app non li invia da nessuna parte.</li>
+    </ul>
+  </section>
+  <section class="card wide">
+    <h2>Disinstallare</h2>
+    <p style="margin:0;color:var(--muted)">Apri trattoV, clicca il menu <b>⋮</b> (in Edge <b>…</b>) in alto nella sua finestra, scegli <b>Disinstalla trattoV</b> e conferma con <b>Rimuovi</b>. Su Windows puoi anche usare Impostazioni › App › App installate. I file che hai salvato restano dove sono; se spunti anche «Elimina i dati», si cancellano profilo, impegni e il lavoro non salvato.</p>
+  </section>
+  <footer><a href="./">Apri trattoV nel browser</a> · versione /*VERSION*/</footer>
+</main>
+<script>
+(() => {
+  const ua = navigator.userAgent, touchMac = /Macintosh/.test(ua) && navigator.maxTouchPoints > 1;
+  const os = /iPhone|iPad|iPod/.test(ua) || touchMac ? 'mobile' : /Android/.test(ua) ? 'mobile' : /Windows/.test(ua) ? 'win' : /Macintosh|Mac OS X/.test(ua) ? 'mac' : 'other';
+  const br = /Edg\//.test(ua) ? 'edge' : /OPR\//.test(ua) ? 'other' : /Firefox\//.test(ua) ? 'firefox' : /Chrome\//.test(ua) ? 'chrome' : /Safari\//.test(ua) ? 'safari' : 'other';
+  const standalone = (() => { try { return matchMedia('(display-mode: standalone)').matches || navigator.standalone === true; } catch (e) { return false; } })();
+  let bip = null, done = false;
+  if (os !== 'mac') document.querySelectorAll('kbd.mod').forEach(k => { k.textContent = 'Ctrl'; });
+  const mine = os === 'mac' ? 'cMac' : os === 'win' ? 'cWin' : null;
+  if (mine) { const c = document.getElementById(mine); c.classList.add('mine'); c.querySelector('h2').insertAdjacentHTML('beforeend', '<small>il tuo computer</small>'); if (mine === 'cMac') c.parentNode.insertBefore(c, c.parentNode.firstChild); }
+  function render() {
+    const cta = document.getElementById('cta'), note = document.getElementById('note');
+    let h = '<a class="btn pri" href="./">Apri trattoV</a>', n = '';
+    if (done) { h = '<a class="btn pri" href="./">Apri trattoV</a>'; n = '<b>Fatto!</b> trattoV è installato: lo trovi tra le tue app.'; }
+    else if (standalone) n = 'Stai già usando trattoV installato.';
+    else if (bip) { h = '<button class="btn pri" id="go">Installa trattoV</button><a class="btn" href="./">Provalo prima nel browser</a>'; n = 'Un clic e trattoV diventa un’app del tuo computer.'; }
+    else if (os === 'mobile') n = 'trattoV è pensato per il computer: apri questa pagina dal tuo PC o dal tuo Mac.';
+    else if (br === 'safari') n = 'Stai usando Safari: apri trattoV e scegli <b>File › Aggiungi al Dock</b>. Per salvare scegliendo la cartella, meglio installarlo con Chrome.';
+    else if (br === 'firefox') { h = '<button class="btn pri" id="copy">Copia l’indirizzo</button><a class="btn" href="./">Apri trattoV</a>'; n = 'Firefox non installa le app web: copia l’indirizzo e aprilo con Chrome o Edge.'; }
+    else if (br === 'chrome' || br === 'edge') n = 'Clicca l’icona di installazione a destra nella barra degli indirizzi. Se non c’è, forse trattoV è già installato: cercalo tra le tue app.';
+    else n = 'Per installarlo apri questa pagina con Chrome o con Edge.';
+    cta.innerHTML = h; note.innerHTML = n;
+    const go = document.getElementById('go');
+    if (go) go.onclick = async () => { const e = bip; bip = null; try { e.prompt(); const r = await e.userChoice; if (r && r.outcome === 'accepted') done = true; else bip = e; } catch (err) { } render(); };
+    const cp = document.getElementById('copy');
+    if (cp) cp.onclick = async () => { try { await navigator.clipboard.writeText(location.href); cp.textContent = 'Indirizzo copiato'; } catch (e) { cp.textContent = location.href; } };
+  }
+  addEventListener('beforeinstallprompt', e => { e.preventDefault(); bip = e; render(); });
+  addEventListener('appinstalled', () => { done = true; bip = null; render(); });
+  render();
+})();
+</script>
+</body>
+</html>
